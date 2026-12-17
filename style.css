@@ -434,3 +434,129 @@ body {
     height: 50px;
     fill: var(--color-text);
 }
+
+/* Portfolio refresh */
+
+:root {
+    --color-bg: #f7f9fc;
+    --color-text: #111827;
+    --color-surface: #ffffff;
+    --color-border-muted: #dce3ec;
+    --color-switcher-bg: #e8edf4;
+    --accent: #047857;
+    --secondary: #526174;
+}
+
+[data-theme="dark"] {
+    --color-bg: #0d1117;
+    --color-text: #e6edf3;
+    --color-surface: #161b22;
+    --color-border-muted: #30363d;
+    --color-switcher-bg: #21262d;
+    --accent: #6ee7b7;
+    --secondary: #9daebf;
+}
+
+body {
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+.section--home {
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+    padding-block: clamp(48px, 8vw, 100px);
+}
+
+.home__text {
+    color: var(--accent);
+    font-family: Consolas, monospace;
+    font-size: 16px;
+}
+
+.home__text::before {
+    content: "> ";
+}
+
+.home__initials {
+    font-size: clamp(32px, 5vw, 64px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+    margin-block: 14px;
+}
+
+.home__specialty {
+    color: var(--accent);
+    font-size: clamp(18px, 2vw, 24px);
+    font-weight: 600;
+}
+
+.home__description {
+    max-width: 62ch;
+    color: var(--secondary);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.section__img {
+    border-radius: 24px;
+}
+
+.home__actions {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.action {
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.action:hover {
+    transform: translateY(-3px);
+    box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.title {
+    font-size: clamp(26px, 3vw, 36px);
+    letter-spacing: -0.035em;
+    line-height: 1.25;
+}
+
+.title::before {
+    content: "// ";
+    color: var(--accent);
+    font-family: monospace;
+}
+
+.nav-list__link:hover {
+    color: var(--accent);
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+    .section--home {
+        padding-block: 42px;
+    }
+
+    .home__description {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .action {
+        transition: none;
+    }
+
+    .action:hover {
+        transform: none;
+    }
+}
