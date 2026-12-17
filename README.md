@@ -1,67 +1,37 @@
-# Интерактивное резюме на HTML, CSS, JavaScript
+# Interactive Resume
 
-Одностраничный сайт-резюме, сверстанный на чистом HTML, CSS и JavaScript без использования фреймворков. Вступительное
-задание для школы Codemasters.
+A personal website showcasing my education, technical skills
+and development projects.
 
-Опубликованный сайт: https://krealf.github.io/interactive-summary/
+Built entirely with HTML, CSS and vanilla JavaScript.
 
-Референсы:
-https://i.pinimg.com/736x/80/94/df/8094df73249f1497dd8eb6b8f9111e42.jpg
+[View live website](https://krealf.github.io/interactive-summary/)
 
-Обязательные задачи:
+## Features
 
-- [x] адаптивное одностраничное резюме;
-- [x] интерактивный раздел навыков с категориями и поиском;
-- [x] светлая и тёмная тема с сохранением выбранного варианта;
-- [x] отдельный публичный GitHub-репозиторий;
-- [x] опубликованный через GitHub Pages сайт;
-- [x] README.md с краткой информацией о работе.
+- Searchable technical skills
+- Skill filtering by category
+- Light and dark themes
+- Persistent theme preferences
+- Responsive layout
+- Project showcase and contact information
 
-Сведенья, которые должны быть на сайте:
+## Built with
 
-- [x] имя и фамилию;
-- [x] фотографию или аватар;
-- [x] краткую информацию о себе;
-- [x] образование;
-- [x] навыки;
-- [x] опыт работы, если он есть;
-- [x] проекты, учебные работы или другие достижения;
-- [x] контактную информацию.
-- [x] чему вы учились;
-- [x] какие учебные проекты выполняли;
-- [x] какие технологии пробовали;
-- [ ] какие курсы проходили;
-- [ ] что изучаете сейчас.
+- Semantic HTML
+- CSS custom properties
+- Vanilla JavaScript
+- Local Storage
+- GitHub Pages
 
-Страничка должна:
+## Getting started
 
-- [x] аккуратно выглядеть;
-- [x] нормально отображаться на компьютере;
-- [x] нормально отображаться на мобильном устройстве;
-- [x] не иметь горизонтальной прокрутки на небольшом экране;
-- [x] иметь визуально различимые разделы;
-- [x] использовать Flexbox и/или CSS Grid хотя бы для части расположения элементов.
+Clone the repository and open index.html in your browser.
 
-С помощью JavaScript реализовать:
+No dependencies or build tools are required.
 
-- [x] Разбить навыки по категориям и сделать функционал выбора навыков по категориям.
-- [x] Сделать текстовое поле для поиска навыков. Причём список должен обновляться в реальном времени. Поиск не
-  чувствителен к регистру.
-- [x] Синхронизировать работу поиска и категорий.
-- [x] В случае, если ничего не отображается, то выводить "Ничего не найдено".
-- [x] Добавить переключение светлой и тёмной темы. Внешний вид должен переключаться без перезагрузки. После обновления
-  тема должна сохраниться.
+## Background
 
-Допускается использовать:
-
-- Библиотеки иконок
-- Сторонние шрифты
-
-Можно:
-
-- Пользоваться документацией;
-- Искать информацию через поисковые системы;
-- Читать Stack Overflow и другие технические ресурсы;
-- Смотреть примеры использования отдельных HTML, CSS и JavaScript API;
-- Самостоятельно искать информацию о неизвестной технологии или возможности браузера;
-- Использовать визуальные референсы для дизайна;
+Originally developed as an entrance assignment for
+Codemasters, this project explores interactive interfaces
+without frontend frameworks.
